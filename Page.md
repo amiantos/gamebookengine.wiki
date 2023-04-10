@@ -12,7 +12,7 @@ Gamebook Engine does some validation in the editor to help you: if the page type
 
 ## The Content
 
-Page content is plain text formatted with Markdown. There's currently no real limit on how much content you can put in the page, excepting the database level list of what Core Data String type can hold.
+Page content is plain text formatted with Markdown. There's currently no real limit on how much content you can put in the page, excepting the database level limit of what Core Data String type can hold. Let's not try to find out what that is, it's probably too much for anyone to reasonably read.
 
 ### Markdown Support
 
