@@ -1,5 +1,3 @@
-# Page Overview
-
 Pages are the core building block of Gamebook Engine.
 
 Pages have an internal semi-optional attribute: type.
