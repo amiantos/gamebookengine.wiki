@@ -18,16 +18,7 @@ Gamebook Engine is currently available on TestFlight
 1. Download [TestFlight](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone) on your iOS devices from [the App Store](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone).
 2. Then [join the Gamebook Engine beta](https://testflight.apple.com/join/FjHHmoVy).
 
-# Learn More 
-
-- [[Gamebook|Gamebook]]
-  - [[Attribute|Attribute]]
-  - [[Page|Page]]
-    - [[Consequence|Consequence]]
-    - [[Decision|Decision]]
-      - [[Rule|Rule]]
-
-## Gamebook Structure Overview
+# Gamebook Structure Overview
 
 At the most basic level, a Gamebook is composed of [[Pages|Page]]. Every Page, except for ending Pages, must have at least one [[Decision|Decision]] that the player can make. These Decisions lead to other Pages. This is your basic choosable path adventure game format, just a bit automated for you and the player so you don't need to say, "Turn to page 24". But Gamebook Engine goes a little bit further by adding Attributes.
 
@@ -38,3 +29,12 @@ When you're setting up a Decisions on a Page, you can set [[Rules|Rule]] to gove
 Modifying Attributes is handled via [[Consequences|Consequence]], which are defined at the Page level. The general idea being that it's the content of the page that really determines what has changed for the player, which means that the Consequences could be "the consequences of your actions" or simply the "consequences of that page". Like if the player character picks up a key, or if the player character damages their relationship with another character.
 
 With these simple underlying concepts you should be able to build dynamic gamebooks that entertain and delight players. Never be afraid to experiment and try new things, and be sure to share your gamebooks with your friends!
+
+## Learn More 
+
+- [[Gamebook|Gamebook]]
+  - [[Attribute|Attribute]]
+  - [[Page|Page]]
+    - [[Consequence|Consequence]]
+    - [[Decision|Decision]]
+      - [[Rule|Rule]]
