@@ -4,7 +4,11 @@ Gamebook Engine is an all-in-one iOS app for creating and playing gamebooks, a t
 
 ## What makes Gamebook Engine special?
 
-Gamebooks created with Gamebook Engine can be a little more robust than a simple [Choose Your Own Adventure](https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure) book: what [[Decisions|Decision]] a player can make on each [[Page|Page]] are determined by [[Rules|Rule]] that look at the player's [[Attributes|Attribute]]. Of course, the player's [[Attributes|Attribute]] are modified by the [[Consequences| Consequence]] of the player's actions throughout the story.
+### Dynamic Content
+
+Gamebooks created with Gamebook Engine can be a little more robust than a simple [Choose Your Own Adventure](https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure) book: what [[Decisions|Decision]] a player can make on each [[Page|Page]] are determined by [[Rules|Rule]] that look at the player's [[Attributes|Attribute]]. Of course, the player's [[Attributes|Attribute]] are modified by the [[Consequences|Consequence]] of the player's actions throughout the story. Learn more about [[Gamebook Structure here|Gamebook-Structure]].
+
+### Easy Export
 
 Gamebooks can be exported to `.gbook` files, which are actually just your gamebook in plain-text, JSON-formatted. Gamebook Engine can, of course, import in any `.gbook` file. These lightweight files can easily be sent over iMessage, Discord, or Email.
 
