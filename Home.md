@@ -8,13 +8,13 @@ Gamebooks created with Gamebook Engine can be a little more robust than a simple
 
 Attributes allows you to write dynamic adventures without having to manually keep track of every player decision. Want to remember that the player saw a certain event or picked up a certain item? Create an [[Attribute|Attribute]] for it to keep track of it. You can also use [[Attributes|Attribute]] to manage player health, currency, NPC relationships, ... and whatever else you can think of.
 
-## Download
+# Download
 
 Gamebook Engine is currently available on TestFlight
 1. Download [TestFlight](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone) on your iOS devices from [the App Store](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone).
 2. Then [join the Gamebook Engine beta](https://testflight.apple.com/join/FjHHmoVy).
 
-## Learn More
+# Learn More
 
 - [[Gamebook|Gamebook]]
 - [[Attribute|Attribute]]
