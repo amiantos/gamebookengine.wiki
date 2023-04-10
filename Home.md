@@ -1,1 +1,1 @@
-Welcome to the BRGamebookEngine wiki!
+Welcome to the Gamebook Engine wiki!
