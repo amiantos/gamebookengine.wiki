@@ -20,7 +20,12 @@ You should note that Gamebook Engine has **no online services or accounts**. Gam
 
 # Download
 
-Gamebook Engine is currently available on TestFlight
+- [Download Gamebook Engine for iOS 15.6 and later on the App Store](https://apps.apple.com/us/app/gamebook-engine/id1478537871)
+
+# Beta Test
+
+If you want to beta test pre-release versions of Gamebook Engine, you can join the beta on TestFlight.
+
 1. Download [TestFlight](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone) on your iOS devices from [the App Store](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone).
 2. Then [join the Gamebook Engine beta](https://testflight.apple.com/join/FjHHmoVy).
 
