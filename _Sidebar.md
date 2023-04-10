@@ -1,7 +1,0 @@
-- [[Home|Home]]
-- [[Gamebook Structure|gamebook-structure]]
-  - [[Attribute|Attribute]]
-  - [[Page|Page]]
-    - [[Consequence|Consequence]]
-    - [[Decision|Decision]]
-      - [[Rule|Rule]]
