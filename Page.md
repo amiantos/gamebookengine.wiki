@@ -1,5 +1,7 @@
 Pages are the core building block of Gamebook Engine.
 
+When players land on a page, Consequences' affect on Attributes are determined _before_ Decision Rules are checked.
+
 # Type
 
 By default, a page has no type, it is just considered a "normal" page.
