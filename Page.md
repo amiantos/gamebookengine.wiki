@@ -16,7 +16,7 @@ Page content is plain text formatted with Markdown. There's currently no real li
 
 ### Markdown Support
 
-We use [MarkdownKit](https://github.com/bmoliveira/MarkdownKit#supported-elements) for rendering in iOS, and its Markdown support is relatively limited, but the important things are supported:
+We use [MarkdownKit](https://github.com/bmoliveira/MarkdownKit#supported-elements) for rendering Markdown in iOS, and its Markdown support is relatively limited, but the important things are supported:
 
 ```
 *italic* or _italics_
