@@ -1,3 +1,4 @@
+- [[Home|Home]]
 - [[Gamebook Structure|gamebook-structure]]
   - [[Attribute|Attribute]]
   - [[Page|Page]]
