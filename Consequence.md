@@ -17,4 +17,4 @@ A Consequence can perform one of four actions to the current value of the attrib
 
 # Amount
 
-Amount is the value of the consequence used in the above actions
+Amount is the value of the consequence used in the above actions.
