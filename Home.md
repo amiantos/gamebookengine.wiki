@@ -1,6 +1,6 @@
 # Gamebook Engine
 
-Gamebook Engine is an all-in-one iOS app for creating and playing gamebooks, a type of interactive fiction where your choices influence the outcome of the story.
+Gamebook Engine is an all-in-one iOS app for creating and playing gamebooks, a type of interactive fiction where the player's choices influence the outcome of the story.
 
 ## What makes Gamebook Engine special?
 
