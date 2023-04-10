@@ -8,11 +8,13 @@ Pages have three main components: the content, the decisions, and the consequenc
 
 ## Type
 
-By default, a page has no real type. But the first page of a game fulfills a special purpose and must be marked as such. There can only be one first page in a game.
+By default, a page has no type, it is just considered a "normal" page.
 
-Similarly, an "ending" page should also be marked, and it cannot have any decisions (since it is the end of the story).
+But the first page of a game fulfills a special purpose and must be marked as such, so that the app can find it among the other pages. There can only be one first page in a game.
 
-Gamebook Engine does some validation to help you out: if the page type is "first" or "normal", it will warn you in multiple places if that page does not have any decisions. The page will be marked with a warning symbol in the tree view, and in the page editor there will be a warning telling you to create decisions or mark the page as an ending.
+Similarly, an ending page should also be marked, and it cannot have any decisions (since it is the end of the story). There can be as many ending pages in a game as you want.
+
+Gamebook Engine does some validation in the editor to help you: if the page type is "first" or "normal", it will warn you in multiple places if that page does not have any decisions. The page will be marked with a warning symbol in the tree view, and in the page editor there will be a warning telling you to create decisions or mark the page as an ending.
 
 ## The Content
 
@@ -46,4 +48,10 @@ We use [MarkdownKit](https://github.com/bmoliveira/MarkdownKit#supported-element
 
 ## Decisions
 
+Every page, except for ending pages, must have at least one [[Decision|Decision]].
+
+Ending pages may not have any decisions.
+
 ## Consequences
+
+Every page can have [[Consequences|Consequence]] but they are not required.
