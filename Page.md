@@ -6,6 +6,14 @@ Pages have three main components: the content, the decisions, and the consequenc
 
 Pages also have an internal semi-optional attribute: type.
 
+## Type
+
+By default, a page has no real type. But the first page of a game fulfills a special purpose and must be marked as such. There can only be one first page in a game.
+
+Similarly, an "ending" page should also be marked, and it cannot have any decisions (since it is the end of the story).
+
+Gamebook Engine does some validation to help you out: if the page type is "first" or "normal", it will warn you in multiple places if that page does not have any decisions. The page will be marked with a warning symbol in the tree view, and in the page editor there will be a warning telling you to create decisions or mark the page as an ending.
+
 ## The Content
 
 Page content is plain text formatted with Markdown. There's currently no real limit on how much content you can put in the page, excepting the database level list of what Core Data String type can hold.
@@ -35,3 +43,7 @@ We use [MarkdownKit](https://github.com/bmoliveira/MarkdownKit#supported-element
 `code` or ```code```
 [Links](http://github.com/ivanbruel/MarkdownKit/)
 ```
+
+## Decisions
+
+## Consequences
