@@ -2,6 +2,8 @@ Consequences are how Attributes are modified.
 
 Consequences are set at the Page level.
 
+When players land on a page, Consequences' affect on Attributes are determined _before_ Decision Rules are checked.
+
 # Attribute
 
 Every Consequence must have an Attribute selected that it modifies.
