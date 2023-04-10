@@ -23,3 +23,7 @@ You should note that Gamebook Engine has **no online services or accounts**. Gam
 Gamebook Engine is currently available on TestFlight
 1. Download [TestFlight](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone) on your iOS devices from [the App Store](https://apps.apple.com/us/app/testflight/id899247664?platform=iphone).
 2. Then [join the Gamebook Engine beta](https://testflight.apple.com/join/FjHHmoVy).
+
+# Who's in charge here?
+
+The "[benevolent dictator](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life)" of this project is [Brad Root](https://github.com/amiantos). Back in 2019, he wanted to write a choosable path adventure game, and decided that the obvious first step was to build an entire app for doing so.
