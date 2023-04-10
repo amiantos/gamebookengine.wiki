@@ -9,3 +9,11 @@ When you're setting up a Decisions on a Page, you can set [[Rules|Rule]] to gove
 Modifying Attributes is handled via [[Consequences|Consequence]], which are defined at the Page level. The general idea being that it's the content of the page that really determines what has changed for the player, which means that the Consequences could be "the consequences of your actions" or simply the "consequences of that page". Like if the player character picks up a key, or if the player character damages their relationship with another character.
 
 With these simple underlying concepts you should be able to build dynamic gamebooks that entertain and delight players. Never be afraid to experiment and try new things, and be sure to share your gamebooks with your friends!
+
+# Learn More
+
+- [[Attribute|Attribute]]
+- [[Page|Page]]
+  - [[Decision|Decision]]
+    - [[Rule|Rule]]
+  - [[Consequence|Consequence]]
