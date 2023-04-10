@@ -1,9 +1,5 @@
 Pages are the core building block of Gamebook Engine.
 
-Pages have an internal semi-optional attribute: type.
-
-Pages have three main components: the content, the decisions, and the consequences.
-
 ## Type
 
 By default, a page has no type, it is just considered a "normal" page.
