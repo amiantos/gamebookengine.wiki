@@ -14,6 +14,6 @@ With these simple underlying concepts you should be able to build dynamic gamebo
 
 - [[Attribute|Attribute]]
 - [[Page|Page]]
+  - [[Consequence|Consequence]]
   - [[Decision|Decision]]
     - [[Rule|Rule]]
-  - [[Consequence|Consequence]]
